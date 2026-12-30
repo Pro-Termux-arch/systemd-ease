@@ -2,6 +2,7 @@ import QtQuick
 import Quickshell
 import Quickshell.Io
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "Model.js" as Model
 
@@ -19,10 +20,10 @@ Panel {
   property var hostWidget: null
   property string bridgePath: ""
 
-  readonly property color fg: bar ? bar.foreground : Color.foreground
-  readonly property color dim: bar ? Qt.darker(bar.foreground, 1.4) : Color.muted
-  readonly property color bad: bar ? bar.urgent : Color.urgent
-  readonly property color good: Color.accent
+  readonly property color fg: bar ? bar.foreground : Commons.Color.foreground
+  readonly property color dim: bar ? Qt.darker(bar.foreground, 1.4) : Commons.Color.muted
+  readonly property color bad: bar ? bar.urgent : Commons.Color.urgent
+  readonly property color good: Commons.Color.accent
   readonly property string family: bar ? bar.fontFamily : Style.font.family
 
   // ---- views ----
@@ -883,7 +884,7 @@ Panel {
         opened: root.confirmRequest !== null
         message: root.confirmRequest ? root.confirmRequest.message : ""
         confirmText: "Yes, do it"
-        background: Color.popups.background
+        background: Commons.Color.popups.background
         foreground: root.fg
         onCanceled: root.confirmRequest = null
         onConfirmed: {

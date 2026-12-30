@@ -3,6 +3,7 @@ import QtQuick.Dialogs
 import Quickshell
 import Quickshell.Io
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "Model.js" as Model
 
@@ -18,10 +19,10 @@ Item {
   signal cancelled()
   signal finished(string unit, string message)
 
-  readonly property color fg: bar ? bar.foreground : Color.foreground
-  readonly property color dim: bar ? Qt.darker(bar.foreground, 1.4) : Color.muted
-  readonly property color bad: bar ? bar.urgent : Color.urgent
-  readonly property color good: Color.accent
+  readonly property color fg: bar ? bar.foreground : Commons.Color.foreground
+  readonly property color dim: bar ? Qt.darker(bar.foreground, 1.4) : Commons.Color.muted
+  readonly property color bad: bar ? bar.urgent : Commons.Color.urgent
+  readonly property color good: Commons.Color.accent
   readonly property string family: bar ? bar.fontFamily : Style.font.family
 
   readonly property bool inputFocused: kindSearch.activeFocus || cmdField.activeFocus

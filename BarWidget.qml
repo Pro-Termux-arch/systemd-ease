@@ -2,6 +2,7 @@ import QtQuick
 import Quickshell
 import Quickshell.Io
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // Bar widget: a cog with a failed-service alarm. Left click opens the
@@ -112,8 +113,8 @@ BarWidget {
         textFormat: Text.PlainText
         text: "\u{f013}"
         color: root.failedCount > 0
-          ? (root.bar ? root.bar.urgent : Color.urgent)
-          : (root.bar ? root.bar.barForeground : Color.foreground)
+          ? (root.bar ? root.bar.urgent : Commons.Color.urgent)
+          : (root.bar ? root.bar.barForeground : Commons.Color.foreground)
         font.family: root.bar ? root.bar.fontFamily : Style.font.family
         font.pixelSize: Style.font.icon
         renderType: Text.NativeRendering
@@ -124,7 +125,7 @@ BarWidget {
         anchors.verticalCenter: parent.verticalCenter
         textFormat: Text.PlainText
         text: root.failedCount > 99 ? "99+" : String(root.failedCount)
-        color: root.bar ? root.bar.urgent : Color.urgent
+        color: root.bar ? root.bar.urgent : Commons.Color.urgent
         font.family: root.bar ? root.bar.fontFamily : Style.font.family
         font.pixelSize: Style.font.bodySmall
         font.bold: true

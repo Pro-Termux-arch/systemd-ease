@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "io.github.pro-termux-arch.systemd-ease",
   "name": "Systemd Ease",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "local",
   "license": "MIT",
   "description": "Manage systemd services the easy way: search, filter, start/stop, boot toggle, logs, boot-time view, and a guided creator with optional watchdog.",

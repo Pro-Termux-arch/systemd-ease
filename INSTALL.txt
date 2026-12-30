@@ -1,4 +1,4 @@
-Systemd Ease v1.0.0 — for Omarchy
+Systemd Ease v1.0.1 — for Omarchy
 ====================================
 
 WHAT THIS IS
